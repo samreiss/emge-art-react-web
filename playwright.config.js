@@ -7,14 +7,14 @@ export default defineConfig({
   use: {
     headless: true,
     viewport: { width: 1280, height: 720 },
-    baseURL: 'http://localhost:5173',
+    baseURL: 'http://127.0.0.1:4179',
     screenshot: 'only-on-failure', // Capture screenshots on test failures
   },
   webServer: {
-    command: 'make start', // or 'npm run dev' if you use npm
-    port: 5173, // Port where your app runs
+    command: 'yarn dev --host 127.0.0.1 --port 4179 --strictPort',
+    url: 'http://127.0.0.1:4179',
     timeout: 120 * 1000, // Wait for 2 minutes to start the server
-    reuseExistingServer: !process.env.CI, // Only start a new server if none is running
+    reuseExistingServer: false,
   },
   projects: [
     { name: 'Chromium', use: { browserName: 'chromium' } },

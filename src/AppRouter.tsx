@@ -1,7 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Container from './components/Container';
-import Status from './pages/Status';
 import Index from './pages/Index';
 import Bio from './pages/MeetNicoleReiss';
 import DistrictOfficeArtDisplay from './pages/DistrictOfficeArtDisplay';

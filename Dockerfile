@@ -15,10 +15,10 @@ RUN apk update && \
 # Set the working directory
 WORKDIR /var/www/clientapp_frontend
 
-COPY package.json .
+COPY package.json yarn.lock ./
 
 # Install dependencies with clean refresh
-RUN yarn install
+RUN yarn install --frozen-lockfile
 
 COPY . .
 
