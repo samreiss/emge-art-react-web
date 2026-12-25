@@ -51,6 +51,7 @@ jobs:
             samreissteam/emge-art-react-web:${{ env.IMAGE_DATE }}.${{ github.sha }}
             samreissteam/emge-art-react-web:latest
           platforms: linux/amd64,linux/arm64
-          build-args: --no-cache
+          no-cache: true
+          pull: true
           provenance: true  # Enables provenance attestation
           sbom: true        # Enables SBOM attestation
