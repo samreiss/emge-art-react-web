@@ -19,6 +19,8 @@ Mrs. Nicole Reiss has been teaching at Emge Elementary since the 2003-2004 schoo
 
 ## Getting Started
 
+Node.js 20 or newer and Yarn 1 are required. CI tests Node.js 22 and 24.
+
 To run this project locally, follow these steps:
 
 1. Clone this repository to your local machine.
